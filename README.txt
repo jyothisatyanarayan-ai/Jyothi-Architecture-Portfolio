@@ -1,0 +1,1 @@
+Upload portfolio.html to the ROOT of your GitHub Pages repository, replacing the old portfolio.html. Do not upload the ZIP itself. The Polestar image is embedded in portfolio.html and requires no images folder. Check the commit, Actions deployment, then hard-refresh.
